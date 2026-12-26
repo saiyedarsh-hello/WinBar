@@ -1,0 +1,4 @@
+#include "setup_resource.h"
+
+IDI_SETUP_ICON ICON   "..\\resources\\DeskWidgets.ico"
+IDR_APP_EXE    RCDATA "..\\build\\winBar.exe"

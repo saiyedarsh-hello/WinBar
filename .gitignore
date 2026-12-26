@@ -1,0 +1,22 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+*.obj
+*.res
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
