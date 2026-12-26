@@ -4,6 +4,8 @@ A lightweight native top bar for Windows 10 and 11 built with C++20, Win32, Dire
 
 winBar compiles to a single statically linked executable (~658 KB) with no external runtimes, browser engines, or background frameworks.
 
+**[Download for Windows (Latest Release)](https://github.com/saiyedarsh-hello/WinBar/releases/latest)**
+
 ## Features
 
 - **Top bar layout** — Slim obsidian bar anchored to the top of the screen with optional AppBar space reservation.
@@ -29,7 +31,7 @@ Items marked with `*` can be toggled on or off. Music also hides when no media s
 
 ## Install
 
-Run `winBar-Setup.exe` from the build output (or distribute it directly to another Windows 10/11 PC):
+Download `winBar-Setup.exe` from the [GitHub Releases page](https://github.com/saiyedarsh-hello/WinBar/releases/latest) (or use the build output) and run it on any Windows 10/11 PC:
 
 - Installs to `%LOCALAPPDATA%\Programs\winBar\` with no administrator privileges required.
 - Creates a Start Menu shortcut and optional Desktop shortcut.
